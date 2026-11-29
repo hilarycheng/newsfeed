@@ -1,6 +1,6 @@
 const ROOT = new URL(self.registration.scope);
 const PREFIX = 'newsfeed:' + ROOT.href + ':';
-const CACHE = PREFIX + 'c410297e180982c579129b69adc007725a79ddd330a75a943630cdb4acf6c5d4';
+const CACHE = PREFIX + 'b54ab1123337e790a5cf7c3a3629292083da7a7ba07612182be26f23650d95ce';
 const INDEX = new URL('index.html', ROOT).href;
 const ASSETS = ['index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'].map(path => new URL(path, ROOT).href);
 
